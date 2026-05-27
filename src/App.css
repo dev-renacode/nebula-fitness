@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+/* ==========================================
+   EXCON FONT FAMILIES (STATIC & VARIABLE)
+   ========================================== */
+
+/* Thin - 100 */
+@font-face {
+  font-family: 'Excon';
+  src: url('/fonts/Excon-Thin.woff2') format('woff2'),
+       url('/fonts/Excon-Thin.woff') format('woff'),
+       url('/fonts/Excon-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Light - 300 */
+@font-face {
+  font-family: 'Excon';
+  src: url('/fonts/Excon-Light.woff2') format('woff2'),
+       url('/fonts/Excon-Light.woff') format('woff'),
+       url('/fonts/Excon-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Regular - 400 */
+@font-face {
+  font-family: 'Excon';
+  src: url('/fonts/Excon-Regular.woff2') format('woff2'),
+       url('/fonts/Excon-Regular.woff') format('woff'),
+       url('/fonts/Excon-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Medium - 500 */
+@font-face {
+  font-family: 'Excon';
+  src: url('/fonts/Excon-Medium.woff2') format('woff2'),
+       url('/fonts/Excon-Medium.woff') format('woff'),
+       url('/fonts/Excon-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold - 700 */
+@font-face {
+  font-family: 'Excon';
+  src: url('/fonts/Excon-Bold.woff2') format('woff2'),
+       url('/fonts/Excon-Bold.woff') format('woff'),
+       url('/fonts/Excon-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Black - 900 */
+@font-face {
+  font-family: 'Excon';
+  src: url('/fonts/Excon-Black.woff2') format('woff2'),
+       url('/fonts/Excon-Black.woff') format('woff'),
+       url('/fonts/Excon-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Variable Font (w/ support for weights 100-900) */
+@font-face {
+  font-family: 'Excon-Variable';
+  src: url('/fonts/Excon-Variable.woff2') format('woff2-variations'),
+       url('/fonts/Excon-Variable.woff2') format('woff2'),
+       url('/fonts/Excon-Variable.woff') format('woff'),
+       url('/fonts/Excon-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ==========================================
+   GLOBAL DEFAULT SETTINGS
+   ========================================== */
+
+:root {
+  font-family: 'Excon', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: #0A0A0A;
+}
+
+@theme {
+  --color-primary: #F85501;
+  --color-background: #0A0A0A
+}
+
+/* Animations are now handled by Framer Motion */
